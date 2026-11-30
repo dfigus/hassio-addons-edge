@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update Alpine packages to v2.13.9-r5 (#674)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update nginx APK package to v1.30.8-r0 (#673)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

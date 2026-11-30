@@ -148,10 +148,10 @@ SOFTWARE.
 [solarflow-control-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [solarflow-control-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [solarflow-control-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[addon-tvheadend]: https://github.com/dfigus/addon-tvheadend/tree/ce9e58f
-[addon-doc-tvheadend]: https://github.com/dfigus/addon-tvheadend/blob/ce9e58f/README.md
+[addon-tvheadend]: https://github.com/dfigus/addon-tvheadend/tree/ce7908b
+[addon-doc-tvheadend]: https://github.com/dfigus/addon-tvheadend/blob/ce7908b/README.md
 [tvheadend-issue]: https://github.com/dfigus/addon-tvheadend/issues
-[tvheadend-version-shield]: https://img.shields.io/badge/version-ce9e58f-blue.svg
+[tvheadend-version-shield]: https://img.shields.io/badge/version-ce7908b-blue.svg
 [tvheadend-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [tvheadend-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [tvheadend-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg

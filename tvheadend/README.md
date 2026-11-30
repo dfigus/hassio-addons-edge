@@ -33,5 +33,5 @@ This add-on has the following additional software preinstalled:
 [forum-shield]: https://img.shields.io/badge/community-forum-brightgreen.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-ce9e58f-blue.svg
-[release]: https://github.com/dfigus/addon-tvheadend/tree/ce9e58f
+[release-shield]: https://img.shields.io/badge/version-ce7908b-blue.svg
+[release]: https://github.com/dfigus/addon-tvheadend/tree/ce7908b
