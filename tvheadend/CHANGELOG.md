@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update Add-on base image to v21.1.0 (#675)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update picons/picons to v2026-11-28--12-24-26 (#676)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
