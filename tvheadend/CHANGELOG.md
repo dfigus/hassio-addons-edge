@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update openssl-dev APK package to v3.5.9-r2 (#678)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Add-on base image to v21.1.1 (#677)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
