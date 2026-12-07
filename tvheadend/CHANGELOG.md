@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update picons/picons to v2026-12-06--01-19-49 (#680)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update openssl-dev APK package to v3.5.9-r2 (#678)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
