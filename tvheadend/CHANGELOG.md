@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update nginx APK package to v1.30.9-r0 (#684)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update dbus-dev APK package to v1.16.6-r0 (#682)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
