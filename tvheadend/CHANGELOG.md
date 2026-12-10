@@ -1,4 +1,10 @@
 # Changelog since v8.0.4
+- ⬆️ Update dbus-dev APK package to v1.16.6-r0 (#682)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update Alpine packages to v3.14.11-r0 (#681)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update picons/picons to v2026-12-06--01-19-49 (#680)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
