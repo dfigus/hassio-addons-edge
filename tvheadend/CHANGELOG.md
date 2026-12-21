@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update picons/picons to v2026-12-12--19-02-21 (#685)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update nginx APK package to v1.30.9-r0 (#684)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
