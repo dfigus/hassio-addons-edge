@@ -1,4 +1,10 @@
 # Changelog since v8.0.4
+- ⬆️ Update picons/picons to v2026-12-26--21-47-22 (#687)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update streamlink to v8.7.0 (#688)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update picons/picons to v2026-12-12--19-02-21 (#685)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
