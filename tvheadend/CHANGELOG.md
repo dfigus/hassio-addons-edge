@@ -1,4 +1,7 @@
 # Changelog since v8.0.4
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#690)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update picons/picons to v2026-12-26--21-47-22 (#687)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
